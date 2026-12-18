@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inicio | Albergue de conejos</title>
+    <link rel="icon" type="image/png" href="img/bonejo_icon.png">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <div class="bg-body-secondary d-flex flex-column min-vh-100">
+
+        <nav class="navbar navbar-expand-lg bg-dark py-2" data-bs-theme="dark">
+            <div class="container-fluid wrap">
+                <a class="navbar-brand me-3" href="index.html">
+                    <img src="img/bonejo_icon.png" alt="Albergue de conejos - Inicio" class="img-fluid" width="30" height="30">
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Mostrar u ocultar menú">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="index.html">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="nosotros.html">Nosotros</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="tienda.html">Adoptar</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contactos.html">Contactos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="blog.html">Blog</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="noticias.html">Noticias</a>
+                    </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+
+        <header class="container-fluid p-0">
+            <div id="carouselInicio" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-indicators">
+                    <button type="button" data-bs-target="#carouselInicio" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Diapositiva 1"></button>
+                    <button type="button" data-bs-target="#carouselInicio" data-bs-slide-to="1" aria-label="Diapositiva 2"></button>
+                    <button type="button" data-bs-target="#carouselInicio" data-bs-slide-to="2" aria-label="Diapositiva 3"></button>
+                </div>
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <img src="img/banner01.png" class="d-block w-100" alt="Seis conejos sentados en fila junto a unas flores">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="img/banner02.png" class="d-block w-100" alt="Conejitos bebé comiendo trébol en el pasto">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="img/banner03.png" class="d-block w-100" alt="Tres conejos saltando bajo un cielo azul">
+                    </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#carouselInicio" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Anterior</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carouselInicio" data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Siguiente</span>
+                </button>
+            </div>
+        </header>
+
+        <main class="flex-grow-1 py-4">
+            <section class="container-fluid wrap text-center mb-5">
+                <h2 class="text-uppercase fs-4 fw-bold">albergue de conejos</h2>
+                <p class="fs-6">Rescatamos, cuidamos y damos en adopción a conejos que buscan un hogar lleno de cariño.</p>
+                <a href="contactos.html" class="btn btn-success">
+                    <i class="bi bi-messenger"></i> Escríbenos
+                </a>
+                <a href="nosotros.html" class="btn btn-outline-success">Consultar información</a>
+
+                <div class="row g-3 mt-3">
+                    <div class="col-12 col-md-6">
+                        <div class="card h-100 p-3 justify-content-center align-items-center">
+                            <i class="bi bi-award-fill fs-1 text-warning"></i>
+                            <h4 class="fs-5 fw-bold">Garantía 100%</h4>
+                            <p class="fs-6 mb-0">Todos nuestros conejos pasan por revisión veterinaria antes de ser adoptados.</p>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-6">
+                        <div class="card bg-dark text-white h-100 p-3 justify-content-center">
+                            <div class="text-start">
+                                <h4 class="fs-6 fw-bold text-warning">Últimas noticias</h4>
+                                <h4 class="fs-5 fw-bold">Remodelación del albergue</h4>
+                                <p class="fs-6">Estamos mejorando nuestras instalaciones para que los conejitos tengan más espacio.</p>
+                                <div class="btn-group" role="group" aria-label="Filtrar noticias por día">
+                                    <button type="button" class="btn btn-outline-light">Hoy</button>
+                                    <button type="button" class="btn btn-outline-light">Ayer</button>
+                                    <button type="button" class="btn btn-outline-light">Mañana</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="container-fluid wrap text-center">
+                <h2 class="text-uppercase fs-4 fw-bold mb-3">los más traviesos</h2>
+                <div class="row g-3">
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="card h-100 p-3 align-items-center text-center">
+                        <img src="img/bonejo01.png" alt="Juansito, conejo enano color crema" class="img-fluid rounded-1 mb-2">
+                        <h4 class="fs-5 fw-bold">Juansito</h4>
+                        <p class="fs-6">Curioso y juguetón, siempre es el primero en saludar.</p>
+                        <a href="tienda.html" class="btn btn-primary w-100 mt-auto">Consultar datos</a>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="card h-100 p-3 align-items-center text-center">
+                        <img src="img/bonejo02.png" alt="Pipolin, conejo de pelaje rojizo" class="img-fluid rounded-1 mb-2">
+                        <h4 class="fs-5 fw-bold">Pipolin</h4>
+                        <p class="fs-6">Tranquilo y cariñoso, ama las caricias.</p>
+                        <a href="tienda.html" class="btn btn-outline-primary w-100 mt-auto">Consultar datos</a>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="card h-100 p-3 align-items-center text-center">
+                        <img src="img/bonejo03.png" alt="Boñuelo, conejo de orejas caídas" class="img-fluid rounded-1 mb-2">
+                        <h4 class="fs-5 fw-bold">Boñuelo</h4>
+                        <p class="fs-6">Orejas caídas y muchísima dulzura.</p>
+                        <a href="tienda.html" class="btn btn-info w-100 mt-auto">Consultar datos</a>
+                    </div>
+                </div>
+                </div>
+            </section>
+        </main>
+
+        <footer class="container-fluid bg-dark text-white text-center py-3 mt-auto">
+            <div class="wrap">
+                <p class="fs-6 mb-0">Guardería de conejos - Siempre cerca a ti, baby</p>
+            </div>
+        </footer>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+</body>
+</html>

@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adoptar | Albergue de conejos</title>
+    <link rel="icon" type="image/png" href="img/bonejo_icon.png">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <div class="bg-body-secondary d-flex flex-column min-vh-100">
+
+        <nav class="navbar navbar-expand-lg bg-dark py-2" data-bs-theme="dark">
+            <div class="container-fluid wrap">
+                <a class="navbar-brand me-3" href="index.html">
+                    <img src="img/bonejo_icon.png" alt="Albergue de conejos - Inicio" class="img-fluid" width="30" height="30">
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Mostrar u ocultar menú">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="nosotros.html">Nosotros</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="tienda.html">Adoptar</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contactos.html">Contactos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="blog.html">Blog</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="noticias.html">Noticias</a>
+                    </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+
+        <main class="flex-grow-1 py-4">
+            <section class="container-fluid wrap text-center mb-4">
+                <h2 class="text-uppercase fs-4 fw-bold">adopta un conejito</h2>
+                <p class="fs-6">Aquí no vendemos conejos: cada uno se entrega en adopción responsable, con el acompañamiento de nuestro equipo.</p>
+                <button type="button" class="btn btn-outline-dark btn-sm" data-bs-toggle="popover" data-bs-placement="bottom" data-bs-title="Requisitos de adopción" data-bs-content="Ser mayor de edad, presentar tu DNI, contar con un espacio seguro en casa y comprometerte a cuidarlo de por vida.">
+                    <i class="bi bi-info-circle"></i> Requisitos de adopción
+                </button>
+            </section>
+
+            <section class="container-fluid wrap">
+                <ul class="nav nav-tabs" id="adopcionTabs" role="tablist">
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link active" id="individuales-tab" data-bs-toggle="tab" data-bs-target="#individuales" type="button" role="tab" aria-controls="individuales" aria-selected="true">
+                            <i class="bi bi-heart-fill text-danger"></i> Conejos individuales
+                        </button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link" id="grupos-tab" data-bs-toggle="tab" data-bs-target="#grupos" type="button" role="tab" aria-controls="grupos" aria-selected="false">
+                            <i class="bi bi-people-fill text-primary"></i> Camadas y grupos
+                        </button>
+                    </li>
+                </ul>
+
+                <div class="tab-content pt-4" id="adopcionTabsContent">
+                    <div class="tab-pane fade show active" id="individuales" role="tabpanel" aria-labelledby="individuales-tab" tabindex="0">
+                        <h3 class="fs-5 fw-bold mb-3">Conejos individuales en adopción</h3>
+                        <div class="row g-3">
+                        <div class="col-12 col-md-6 col-lg-4">
+                            <div class="card h-100 p-3">
+                                <img src="img/bonejo01.png" alt="Juansito, conejo enano color crema" class="img-fluid rounded mb-3 img-cover">
+                                <h4 class="fs-5 fw-bold text-center">Juansito</h4>
+                                <p class="fs-6 text-center">Enano color crema, curioso y muy sociable.</p>
+                                <div class="d-flex gap-2 mt-auto">
+                                    <button type="button" class="btn btn-primary btn-sm" data-bs-toggle="tooltip" data-bs-placement="top" data-bs-title="Vacunado y desparasitado" aria-label="Vacunado y desparasitado">
+                                        <i class="bi bi-info-circle"></i>
+                                    </button>
+                                    <button type="button" class="btn btn-outline-dark btn-sm flex-grow-1 btn-ver-info" data-bs-toggle="modal" data-bs-target="#infoModal"
+                                        data-nombre="Juansito" data-img="img/bonejo01.png" data-alt="Juansito, conejo enano color crema"
+                                        data-desc="Conejo enano de pelaje crema, muy juguetón y sociable. Ideal para familias con niños." data-detalle="Edad: 3 meses|Tamaño: enano|Vacunas: al día|Carácter: sociable y juguetón">Ver más información de este conejo</button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-12 col-md-6 col-lg-4">
+                            <div class="card h-100 p-3">
+                                <img src="img/bonejo02.png" alt="Pipolin, conejo de pelaje rojizo" class="img-fluid rounded mb-3 img-cover">
+                                <h4 class="fs-5 fw-bold text-center">Pipolin</h4>
+                                <p class="fs-6 text-center">Pelaje rojizo, tranquilo y muy cariñoso.</p>
+                                <div class="d-flex gap-2 mt-auto">
+                                    <button type="button" class="btn btn-primary btn-sm" data-bs-toggle="tooltip" data-bs-placement="top" data-bs-title="Esterilizado y desparasitado" aria-label="Esterilizado y desparasitado">
+                                        <i class="bi bi-info-circle"></i>
+                                    </button>
+                                    <button type="button" class="btn btn-outline-dark btn-sm flex-grow-1 btn-ver-info" data-bs-toggle="modal" data-bs-target="#infoModal"
+                                        data-nombre="Pipolin" data-img="img/bonejo02.png" data-alt="Pipolin, conejo de pelaje rojizo"
+                                        data-desc="Conejo de pelaje rojizo y carácter calmado. Le encanta que lo acaricien." data-detalle="Edad: 4 meses|Tamaño: enano|Esterilizado|Carácter: tranquilo y cariñoso">Ver más información de este conejo</button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-12 col-md-6 col-lg-4">
+                            <div class="card h-100 p-3">
+                                <img src="img/bonejo03.png" alt="Boñuelo, conejo de orejas caídas" class="img-fluid rounded mb-3 img-cover">
+                                <h4 class="fs-5 fw-bold text-center">Boñuelo</h4>
+                                <p class="fs-6 text-center">Orejas caídas, dulce y un poco tímido.</p>
+                                <div class="d-flex gap-2 mt-auto">
+                                    <button type="button" class="btn btn-primary btn-sm" data-bs-toggle="tooltip" data-bs-placement="top" data-bs-title="Raza de orejas caídas (mini lop)" aria-label="Raza de orejas caídas (mini lop)">
+                                        <i class="bi bi-info-circle"></i>
+                                    </button>
+                                    <button type="button" class="btn btn-outline-dark btn-sm flex-grow-1 btn-ver-info" data-bs-toggle="modal" data-bs-target="#infoModal"
+                                        data-nombre="Boñuelo" data-img="img/bonejo03.png" data-alt="Boñuelo, conejo de orejas caídas"
+                                        data-desc="Conejo de orejas caídas, tímido al inicio pero muy dulce cuando toma confianza." data-detalle="Edad: 2 meses|Tamaño: mini lop|Vacunas: primera dosis|Carácter: dulce y tímido">Ver más información de este conejo</button>
+                                </div>
+                            </div>
+                        </div>
+                        </div>
+                    </div>
+
+                    <div class="tab-pane fade" id="grupos" role="tabpanel" aria-labelledby="grupos-tab" tabindex="0">
+                        <h3 class="fs-5 fw-bold mb-3">Camadas y grupos en adopción</h3>
+                        <div class="row g-3">
+                        <div class="col-12 col-md-6 col-lg-4">
+                            <div class="card h-100 p-3">
+                                <img src="img/banner02.png" alt="Seis conejitos bebé comiendo trébol" class="img-fluid rounded mb-3 img-cover">
+                                <h4 class="fs-5 fw-bold text-center">Camada de conejitos</h4>
+                                <p class="fs-6 text-center">Seis hermanitos que buscan hogar.</p>
+                                <div class="d-flex gap-2 mt-auto">
+                                    <button type="button" class="btn btn-primary btn-sm" data-bs-toggle="tooltip" data-bs-placement="top" data-bs-title="Se pueden adoptar por separado" aria-label="Se pueden adoptar por separado">
+                                        <i class="bi bi-info-circle"></i>
+                                    </button>
+                                    <button type="button" class="btn btn-outline-dark btn-sm flex-grow-1 btn-ver-info" data-bs-toggle="modal" data-bs-target="#infoModal"
+                                        data-nombre="Camada de cachorros" data-img="img/banner02.png" data-alt="Seis conejitos bebé comiendo trébol"
+                                        data-desc="Seis hermanitos de pocas semanas, activos y muy curiosos. Se entregan cuando ya comen solos." data-detalle="Cantidad: 6 cachorros|Edad: 5 semanas|Entrega: desde las 8 semanas|Se pueden adoptar por separado o en parejas">Ver más información de esta camada</button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-12 col-md-6 col-lg-4">
+                            <div class="card h-100 p-3">
+                                <img src="img/banner01.png" alt="Seis conejos adultos sentados en fila junto a unas flores" class="img-fluid rounded mb-3 img-cover">
+                                <h4 class="fs-5 fw-bold text-center">Grupo de adultos</h4>
+                                <p class="fs-6 text-center">Conejos adultos que conviven en armonía.</p>
+                                <div class="d-flex gap-2 mt-auto">
+                                    <button type="button" class="btn btn-primary btn-sm" data-bs-toggle="tooltip" data-bs-placement="top" data-bs-title="Conviven bien entre ellos" aria-label="Conviven bien entre ellos">
+                                        <i class="bi bi-info-circle"></i>
+                                    </button>
+                                    <button type="button" class="btn btn-outline-dark btn-sm flex-grow-1 btn-ver-info" data-bs-toggle="modal" data-bs-target="#infoModal"
+                                        data-nombre="Grupo de adultos" data-img="img/banner01.png" data-alt="Seis conejos adultos sentados en fila junto a unas flores"
+                                        data-desc="Conejos adultos y sociables que conviven en armonía. Ideales para familias con un espacio amplio." data-detalle="Cantidad: 6 conejos|Edad: adultos|Conviven bien entre sí|Se recomienda adoptar en pareja">Ver más información de este grupo</button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-12 col-md-6 col-lg-4">
+                            <div class="card h-100 p-3">
+                                <img src="img/Camas-para-conejos.png" alt="Coneja con sus crías recién nacidas sobre viruta" class="img-fluid rounded mb-3 img-cover">
+                                <h4 class="fs-5 fw-bold text-center">Madre con crías</h4>
+                                <p class="fs-6 text-center">Una coneja rescatada con su camada.</p>
+                                <div class="d-flex gap-2 mt-auto">
+                                    <button type="button" class="btn btn-primary btn-sm" data-bs-toggle="tooltip" data-bs-placement="top" data-bs-title="Reserva previa" aria-label="Reserva previa">
+                                        <i class="bi bi-info-circle"></i>
+                                    </button>
+                                    <button type="button" class="btn btn-outline-dark btn-sm flex-grow-1 btn-ver-info" data-bs-toggle="modal" data-bs-target="#infoModal"
+                                        data-nombre="Madre con crías" data-img="img/Camas-para-conejos.png" data-alt="Coneja con sus crías recién nacidas sobre viruta"
+                                        data-desc="Coneja rescatada con su camada recién nacida. Las crías estarán disponibles al terminar la lactancia." data-detalle="Crías: recién nacidas|Estado: en lactancia|Disponibles desde los 2 meses|Adopción con reserva previa">Ver más información de esta camada</button>
+                                </div>
+                            </div>
+                        </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <div class="modal fade" id="infoModal" tabindex="-1" aria-labelledby="infoModalLabel" aria-hidden="true">
+            <div class="modal-dialog modal-dialog-centered modal-lg">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h5 class="modal-title" id="infoModalLabel">Conoce más</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+                    </div>
+                    <div class="modal-body">
+                        <div class="row g-3 align-items-center">
+                            <div class="col-12 col-md-6">
+                                <img id="infoImg" src="" alt="" class="img-fluid rounded">
+                            </div>
+                            <div class="col-12 col-md-6">
+                                <h4 id="infoNombre" class="fs-4 fw-bold"></h4>
+                                <p id="infoDesc"></p>
+                                <ul id="infoDetalle" class="list-unstyled mb-0"></ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-outline-secondary" data-bs-dismiss="modal">Cerrar</button>
+                        <a href="contactos.html" class="btn btn-success"><i class="bi bi-heart-fill"></i> Quiero adoptar</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <footer class="container-fluid bg-dark text-white text-center py-3 mt-auto">
+            <div class="wrap">
+                <p class="fs-6 mb-0">Guardería de conejos - Siempre cerca a ti, baby</p>
+            </div>
+        </footer>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+    <script>
+
+        document.querySelectorAll('[data-bs-toggle="tooltip"]').forEach(el => new bootstrap.Tooltip(el));
+        document.querySelectorAll('[data-bs-toggle="popover"]').forEach(el => new bootstrap.Popover(el));
+
+
+        document.querySelectorAll('.btn-ver-info').forEach(btn => {
+            btn.addEventListener('click', () => {
+                document.getElementById('infoModalLabel').textContent = 'Conoce a ' + btn.dataset.nombre;
+                document.getElementById('infoNombre').textContent = btn.dataset.nombre;
+                document.getElementById('infoDesc').textContent = btn.dataset.desc;
+                const img = document.getElementById('infoImg');
+                img.src = btn.dataset.img;
+                img.alt = btn.dataset.alt;
+
+                const lista = document.getElementById('infoDetalle');
+                lista.innerHTML = '';
+                btn.dataset.detalle.split('|').forEach(texto => {
+                    const li = document.createElement('li');
+                    li.className = 'mb-1';
+                    const icono = document.createElement('i');
+                    icono.className = 'bi bi-check-circle-fill text-success me-2';
+                    li.appendChild(icono);
+                    li.appendChild(document.createTextNode(texto));
+                    lista.appendChild(li);
+                });
+            });
+        });
+    </script>
+</body>
+</html>

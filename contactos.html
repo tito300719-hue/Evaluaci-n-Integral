@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contactos | Albergue de conejos</title>
+    <link rel="icon" type="image/png" href="img/bonejo_icon.png">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <div class="bg-body-secondary d-flex flex-column min-vh-100">
+
+        <nav class="navbar navbar-expand-lg bg-dark py-2" data-bs-theme="dark">
+            <div class="container-fluid wrap">
+                <a class="navbar-brand me-3" href="index.html">
+                    <img src="img/bonejo_icon.png" alt="Albergue de conejos - Inicio" class="img-fluid" width="30" height="30">
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Mostrar u ocultar menú">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="nosotros.html">Nosotros</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="tienda.html">Adoptar</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="contactos.html">Contactos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="blog.html">Blog</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="noticias.html">Noticias</a>
+                    </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+
+        <main class="flex-grow-1 py-4">
+            <section class="container-fluid wrap">
+                <div class="text-center mb-4">
+                    <h2 class="text-uppercase fs-4 fw-bold">contáctanos</h2>
+                    <p class="fs-6">¿Quieres adoptar, donar o tienes alguna consulta? Escríbenos y te responderemos pronto.</p>
+                </div>
+
+                <div class="row g-4">
+                    <div class="col-12 col-lg-7">
+                        <div class="card p-4 h-100">
+                            <div class="d-flex justify-content-between align-items-start mb-3">
+                                <h3 class="fs-4 fw-bold">Envíanos un mensaje</h3>
+                                <button type="button" class="btn btn-outline-info btn-sm" data-bs-toggle="popover" data-bs-placement="left" data-bs-title="Ayuda" data-bs-content="Completa todos los campos. Te responderemos al correo que indiques en un plazo de 24 horas.">
+                                    <i class="bi bi-question-circle"></i> Ayuda
+                                </button>
+                            </div>
+
+                            <form id="formContacto" class="needs-validation" novalidate>
+                                <div class="row g-3 mb-3">
+                                    <div class="col-12 col-md-6">
+                                        <label for="nombre" class="form-label">Nombre completo</label>
+                                        <input type="text" class="form-control" id="nombre" placeholder="Ej. Tito Erick" required minlength="3">
+                                        <div class="invalid-feedback">Ingresa tu nombre completo</div>
+                                    </div>
+                                    <div class="col-12 col-md-6">
+                                        <label for="correo" class="form-label">Correo electrónico</label>
+                                        <input type="email" class="form-control" id="correo" placeholder="nombre@dominio.com" required>
+                                        <div class="invalid-feedback">Ingresa un correo electrónico válido</div>
+                                    </div>
+                                </div>
+
+                                <div class="mb-3">
+                                    <label for="motivo" class="form-label">Motivo de consulta</label>
+                                    <select class="form-select" id="motivo" required>
+                                        <option value="" selected disabled>Seleccione una opción…</option>
+                                        <option value="adopcion">Adopción</option>
+                                        <option value="donacion">Donación</option>
+                                        <option value="reclamo">Reclamo</option>
+                                    </select>
+                                    <div class="invalid-feedback">Selecciona un motivo de consulta.</div>
+                                </div>
+
+                                <div class="mb-3">
+                                    <label for="mensaje" class="form-label">Mensaje</label>
+                                    <textarea class="form-control" id="mensaje" rows="5" placeholder="Escribe tu mensaje aquí..." required minlength="10"></textarea>
+                                    <div class="invalid-feedback">Escribe un mensaje de al menos 10 caracteres</div>
+                                </div>
+
+                                <div class="form-check mb-3">
+                                    <input class="form-check-input" type="checkbox" id="terminos" required>
+                                    <label class="form-check-label" for="terminos">Acepto los términos y condiciones</label>
+                                    <div class="invalid-feedback">Debes aceptar los términos y condiciones para continuar</div>
+                                </div>
+
+                                <div class="d-flex flex-wrap gap-2">
+                                    <button type="submit" class="btn btn-success">
+                                        <i class="bi bi-cursor-fill"></i> Enviar consulta
+                                    </button>
+                                    <button type="reset" class="btn btn-outline-danger">Limpiar</button>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-lg-5">
+                        <div class="card p-4 h-100">
+                            <h3 class="fs-4 fw-bold">Información del albergue</h3>
+                            <p class="fs-6">Estamos listos para atenderte en nuestra sede o resolver tus dudas.</p>
+                            <ul class="list-unstyled">
+                                <li class="mb-2"><i class="bi bi-geo-alt-fill text-danger"></i> <strong>Dirección:</strong> Av. Las Gardenias 340, Lima</li>
+                                <li class="mb-2"><i class="bi bi-telephone-fill text-primary"></i> <strong>Teléfono:</strong> (01) 458-9210</li>
+                                <li><i class="bi bi-clock-fill text-success"></i> <strong>Horarios de atención</strong></li>
+                            </ul>
+                            <div class="table-responsive mb-3">
+                                <table class="table table-sm table-striped table-bordered align-middle mb-0">
+                                    <thead class="table-dark">
+                                        <tr>
+                                            <th scope="col">Día</th>
+                                            <th scope="col">Horario</th>
+                                            <th scope="col">Estado</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                    <tr>
+                                        <td>Lunes a viernes</td>
+                                        <td>7:30 AM - 9:00 PM</td>
+                                        <td><span class="badge text-bg-success">Abierto</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td>Sábado</td>
+                                        <td>7:30 AM - 9:00 PM</td>
+                                        <td><span class="badge text-bg-success">Abierto</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td>Domingo</td>
+                                        <td>7:30 AM - 9:00 PM</td>
+                                        <td><span class="badge text-bg-success">Abierto</span></td>
+                                    </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                            <img src="img/Camas-para-conejos.png" alt="Coneja con sus crías sobre una cama de viruta" class="img-fluid rounded mt-auto">
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <div class="modal fade" id="confirmacionModal" tabindex="-1" aria-labelledby="confirmacionLabel" aria-hidden="true">
+            <div class="modal-dialog modal-dialog-centered">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h5 class="modal-title" id="confirmacionLabel"><i class="bi bi-check-circle-fill text-success"></i> Consulta enviada</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+                    </div>
+                    <div class="modal-body">
+                        <p class="mb-0">¡Gracias, <span id="nombreConfirmado"></span>! Recibimos tu consulta y te responderemos muy pronto.</p>
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-success" data-bs-dismiss="modal">Entendido</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <footer class="container-fluid bg-dark text-white text-center py-3 mt-auto">
+            <div class="wrap">
+                <p class="fs-6 mb-0">Guardería de conejos - Siempre cerca a ti, baby</p>
+            </div>
+        </footer>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+    <script>
+
+        document.querySelectorAll('[data-bs-toggle="popover"]').forEach(el => new bootstrap.Popover(el));
+
+
+        const form = document.getElementById('formContacto');
+        const modalConfirmacion = new bootstrap.Modal(document.getElementById('confirmacionModal'));
+
+        form.addEventListener('submit', event => {
+            event.preventDefault();
+            event.stopPropagation();
+
+            if (form.checkValidity()) {
+                const nombre = document.getElementById('nombre').value.trim().split(' ')[0];
+                document.getElementById('nombreConfirmado').textContent = nombre;
+                modalConfirmacion.show();
+                form.reset();
+            } else {
+                form.classList.add('was-validated');
+            }
+        });
+
+        form.addEventListener('reset', () => form.classList.remove('was-validated'));
+    </script>
+</body>
+</html>
